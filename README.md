@@ -1,9 +1,6 @@
-# e2e-pipeline
+# Playwright E2E Pipeline for GitHub Actions
 
-Shared Playwright E2E pipeline for AEGIS projects: composite actions, reusable
-workflows and reporting, extracted from myGuardForce
-(`AEGIS-Security-Investigations/license-verification`) so other projects can
-use it.
+AEGIS E2E Pipeline provides reusable GitHub Actions for installing Playwright browsers and hardening Ubuntu package installs in CI. The actions were extracted from MyGuardForce’s Playwright pipeline.
 
 ## Using an action
 
@@ -15,9 +12,7 @@ Reference it by path and pin a commit SHA (keep the tag in a comment):
     browsers: chromium
 ```
 
-This repo is private, so it must have **Settings → Actions → General → Access**
-set to "Accessible from repositories in the organization" for other repos to
-call it.
+Pin the action to a reviewed commit and update that pin when you adopt a newer release.
 
 ## What's here
 
